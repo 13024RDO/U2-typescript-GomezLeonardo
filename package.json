@@ -1,0 +1,26 @@
+{
+  "name": "u2-typescript-gomezleonardo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/13024RDO/U2-typescript-GomezLeonardo.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/13024RDO/U2-typescript-GomezLeonardo/issues"
+  },
+  "homepage": "https://github.com/13024RDO/U2-typescript-GomezLeonardo#readme",
+  "description": "",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "nodemon": "^3.1.10",
+    "rimraf": "^6.0.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
